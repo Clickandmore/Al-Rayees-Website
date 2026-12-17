@@ -7,7 +7,7 @@
       </div>
       <div class="f-col"><h4>{!! __('layout.footer.footer.h4') !!}</h4><a href="{{ $homeHash }}#co-charcoal" class="f-link"><span class="f-dot" style="background:#F08A4B"></span>{!! __('layout.footer.footer.text') !!}</a><a href="{{ $homeHash }}#co-dana" class="f-link"><span class="f-dot" style="background:#E7A9B0"></span>{!! __('layout.footer.footer.text_2') !!}</a><a href="{{ $homeHash }}#co-amtech" class="f-link"><span class="f-dot" style="background:#5FD3C3"></span>{!! __('layout.footer.footer.text_3') !!}</a><a href="{{ $homeHash }}#co-leadwell" class="f-link"><span class="f-dot" style="background:#7FB2FF"></span>{!! __('layout.footer.footer.text_4') !!}</a><a href="{{ $homeHash }}#co-mazhar" class="f-link"><span class="f-dot" style="background:#8FD3A8"></span>{!! __('layout.footer.footer.text_5') !!}</a><a href="{{ $homeHash }}#co-rays" class="f-link"><span class="f-dot" style="background:#E3B77A"></span>{!! __('layout.footer.footer.text_6') !!}</a></div>
       <div class="f-col"><h4>{!! __('layout.footer.footer.h4_2') !!}</h4>
-        <a class="f-link" href="{{ $homeHash }}#about">{!! __('layout.footer.footer.link') !!}</a><a class="f-link" href="{{ $homeHash }}#presence">{!! __('layout.footer.footer.link_2') !!}</a><a class="f-link" href="{{ $homeHash }}#about">{!! __('layout.footer.footer.link_3') !!}</a><a class="f-link" href="#top">{!! __('layout.footer.footer.link_4') !!}</a><a class="f-link" href="{{ $homeHash }}#contact">{!! __('layout.footer.footer.link_5') !!}</a>
+        <a class="f-link" href="{{ $homeHash }}#about">{!! __('layout.footer.footer.link') !!}</a><a class="f-link" href="{{ $homeHash }}#presence">{!! __('layout.footer.footer.link_2') !!}</a><a class="f-link" href="{{ $homeHash }}#about">{!! __('layout.footer.footer.link_3') !!}</a><a class="f-link" href="{{ $homeHash }}#contact">{!! __('layout.footer.footer.link_4') !!}</a>
       </div>
       <div class="f-col"><h4>{!! __('layout.footer.footer.h4_3') !!}</h4>
         <span class="f-link"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg><span dir="ltr">AlraiyesCorporation@alrayees.com</span></span>
@@ -19,7 +19,7 @@
     <div class="f-bar">
       <span>{!! __('layout.footer.footer.span_2') !!}</span>
       <div class="f-legal">
-        <a href="#top">{!! __('layout.footer.footer.a') !!}</a><a href="#top">{!! __('layout.footer.footer.a_2') !!}</a><a class="en" href="{{ localeSwitchUrl($altLocale) }}" lang="{{ $altLocale }}" hreflang="{{ $altLocale }}">{{ $altNative }}</a>
+        <a class="en" href="{{ localeSwitchUrl($altLocale) }}" lang="{{ $altLocale }}" hreflang="{{ $altLocale }}">{{ $altNative }}</a>
         <a class="to-top" href="#top" aria-label="{!! __('layout.footer.footer.aria') !!}"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 7-7 7 7"/><path d="M12 19V5"/></svg></a>
       </div>
     </div>

@@ -12,7 +12,7 @@
 
     {{-- الصفحات الإنجليزية: يعكس كل ما وُضع يدويًا للعربية. آخر ورقة أنماط لتتجاوز ما قبلها --}}
     @if ($direction === 'ltr')
-        <link rel="stylesheet" href="{{ asset('site/assets/css/ltr.css?v=1.0') }}">
+        <link rel="stylesheet" href="{{ asset('site/assets/css/ltr.css?v=1.1') }}">
     @endif
 
     {{-- يخفي محتوى الهيرو قبل بدء الحركة فقط حين تكون الحركة مسموحة --}}

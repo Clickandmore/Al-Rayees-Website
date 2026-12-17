@@ -7,7 +7,7 @@
 
 /* ---------- homepage hero: picture mirrored, text on the left ---------- */
 [dir="ltr"] .hero-bg{left:auto;right:var(--x);scale:-1 1}
-[dir="ltr"] .hero-bg.mirror{left:auto;right:calc(var(--x) + 1834 * var(--s) - 1px);transform:none}
+[dir="ltr"] .hero-bg.mirror{left:auto;right:calc(var(--x) + 1834 * var(--s) - 1px);scale:none;transform:none}
 [dir="ltr"] .hero-mark,[dir="ltr"] .hero-content{right:auto;left:calc(var(--gut-l) + 4px)}
 
 /* ---------- homepage sections ---------- */
@@ -24,7 +24,7 @@
 [dir="ltr"] .toast{direction:ltr}
 [dir="ltr"] .stat-rule{right:auto;left:-1px}
 [dir="ltr"] .stats-line{transform-origin:0 50%}
-[dir="ltr"] .m-on .highlight::before{right:auto;left:-3px}
+[dir="ltr"].m-on .highlight::before{right:auto;left:-3px}
 
 /* ---------- company pages ---------- */
 [dir="ltr"] .cp-visual{left:auto;right:0}
@@ -40,13 +40,14 @@
 [dir="ltr"] .cp-steps::before{background:linear-gradient(90deg,var(--accent),var(--accent-24));transform-origin:0 50%}
 [dir="ltr"] .cp-step-n::after{left:auto;right:-6px}
 [dir="ltr"] .cp-inquiry::before{right:auto;left:-10%}
-[dir="ltr"] .fld select{background-position:calc(100% - 13px) 22px,calc(100% - 18px) 22px;padding-left:14px;padding-right:36px}
+[dir="ltr"] .fld select{background-position:right 14px center;padding-left:14px;padding-right:44px}
 
 @media (prefers-reduced-motion:no-preference) and (hover:hover){
   [dir="ltr"] .btn-acc:hover .ic,[dir="ltr"] .link-acc:hover .ic,[dir="ltr"] .btn-gold:hover .ic,[dir="ltr"] .btn-navy:hover .ic,[dir="ltr"] .co-cta:hover .ic{transform:translateX(6px)}
 }
 
 @media (max-width:1024px){
+  [dir="ltr"] .hero h1{font-size:clamp(28px,10.2vw,72px)}
   [dir="ltr"] .hero-bg{left:0;right:auto}
   [dir="ltr"] .hero-mark,[dir="ltr"] .hero-content{left:auto;right:auto}
   [dir="ltr"] .co-visual .co-index{left:auto;right:18px;transform-origin:100% 0}
@@ -58,7 +59,13 @@
   [dir="ltr"] .lic{left:auto;right:32%}
 }
 [dir="ltr"] .chips{justify-content:flex-start}
-[dir="ltr"] .stat{white-space:normal;padding:8px 28px}
+@media (min-width:1025px){
+  [dir="ltr"] .stat{padding:8px 24px 8px 28px}
+  /* the dark side of the overlay sits behind the text, which is on the left here */
+  [dir="ltr"] .hero-grad{transform:scaleX(-1)}
+}
 [dir="ltr"] .cp-shape-tabs small{display:none}
 [dir="ltr"] .co-count,[dir="ltr"] .cp-count{white-space:nowrap}
 [dir="ltr"] .cp-svc small{display:none}
+@media (max-width:1100px){[dir="ltr"] .tabs{gap:6px}}
+@media (max-width:430px){[dir="ltr"] .stat-c .eu{white-space:normal}}

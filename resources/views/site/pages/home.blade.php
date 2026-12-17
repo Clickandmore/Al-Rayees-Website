@@ -14,5 +14,5 @@
 @endsection
 
 @section('js')
-    <script src="{{ asset('site/assets/js/motion.js?v=1.1') }}"></script>
+    <script src="{{ asset('site/assets/js/motion.js?v=1.2') }}"></script>
 @endsection

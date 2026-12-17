@@ -3,5 +3,5 @@
 <link rel="stylesheet" href="{{ asset('site/assets/fonts/alexandria.css') }}">
 
 {{-- نظام التصميم: الألوان والخطوط والمسافات كلها في site.css؛ motion.css لحالات الحركة --}}
-<link rel="stylesheet" href="{{ asset('site/assets/css/site.css?v=1.0') }}">
+<link rel="stylesheet" href="{{ asset('site/assets/css/site.css?v=1.1') }}">
 <link rel="stylesheet" href="{{ asset('site/assets/css/motion.css?v=1.0') }}">

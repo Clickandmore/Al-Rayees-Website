@@ -22,8 +22,8 @@ return [
             'stat_l_4' => 'export markets',
             'stat_c_4' => 'Middle East ·',
             'aria' => 'Flag of the European Union',
-            'text' => 'European Union',
-            'text_2' => '· Americas',
+            'text' => 'European Union ·',
+            'text_2' => 'Americas',
         ],
         'companies' => [
             'eyebrow' => 'Group businesses',
@@ -1058,7 +1058,7 @@ return [
         'intro' => [
             'eyebrow' => 'About',
             'h2' => 'A trusted partner',
-            'br' => 'For distributors and projects',
+            'br' => 'for distributors and projects',
             'text' => 'A company specialised in manufacturing, supplying and exporting carpets. We offer a wide range of products that combine modern design, high quality and durability, relying on the latest manufacturing technology and the best materials.',
             'b' => 'Our vision',
             'span' => 'To be the first choice in carpets and flooring, with high-quality products and professional service.',

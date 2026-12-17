@@ -251,7 +251,9 @@
   const small = matchMedia('(max-width: 640px)');
   const slot = Object.assign(document.createElement('div'), { className: 'tip-slot' });
   map.after(slot);
-  const homeTip = () => { if (small.matches) { slot.append(tip); slot.classList.toggle('is-open', !!AR.pin); } else { map.append(tip); if (AR.pin) place(AR.pin); } };
+  /* the card shown before any pin is chosen keeps its drawn position, unless longer text would push it past the map */
+  const fitTip = () => { const max = map.clientWidth - tip.offsetWidth; if (tip.offsetLeft > max) tip.style.left = Math.max(0, max) / map.clientWidth * 100 + '%'; };
+  const homeTip = () => { if (small.matches) { slot.append(tip); slot.classList.toggle('is-open', !!AR.pin); } else { map.append(tip); AR.pin ? place(AR.pin) : fitTip(); } };
   const place = p => {
     const k = map.clientWidth / 1184, w = tip.offsetWidth, h = tip.offsetHeight, x = p.dataset.x * k, y = p.dataset.y * k;
     const top = Math.max(0, y - h - 34), left = Math.max(0, Math.min(map.clientWidth - w, x - w + 60 * k));
@@ -279,6 +281,6 @@
     c.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); f(); } });
   });
   pins.forEach(p => { p.addEventListener('pointerenter', e => { if (e.pointerType === 'mouse') show(p); }); ['focus', 'click'].forEach(e => p.addEventListener(e, () => show(p))); });
-  small.addEventListener('change', homeTip); homeTip();
-  let rz; addEventListener('resize', () => { clearTimeout(rz); rz = setTimeout(() => { if (AR.pin && !small.matches) place(AR.pin); }, 120); });
+  small.addEventListener('change', homeTip); homeTip(); document.fonts.ready.then(() => { if (!AR.pin && !small.matches) fitTip(); });
+  let rz; addEventListener('resize', () => { clearTimeout(rz); rz = setTimeout(() => { if (!small.matches) AR.pin ? place(AR.pin) : fitTip(); }, 120); });
 })();

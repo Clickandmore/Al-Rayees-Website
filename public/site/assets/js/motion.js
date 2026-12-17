@@ -85,7 +85,7 @@
     S = { heroEl, sc, zoom, lit, up, spot, upImg, spotImg, shine, mark: $('.hero-mark'), polys: $$('.hero-mark polygon'), logo: $('.hero-mark > img'), content: $('.hero-content') };
   }
   function hero(q, undo) {
-    const { heroEl, sc, lit, up, spot, spotImg, mark, polys, logo, content } = S;
+    const { heroEl, sc, lit, up, spot, spotImg, mark, polys, logo, content } = S, flip = document.documentElement.dir === 'ltr';
     gsap.set(lit, { display: q.desk ? 'block' : 'none' });
     if (!introPlayed) {
       introPlayed = true;
@@ -97,7 +97,7 @@
       /* 1. the brand diamond draws itself, then becomes the aperture that opens on the tower */
       polys.forEach((p, i) => { const L = p.getTotalLength(); tl.fromTo(p, { strokeDasharray: L, strokeDashoffset: i % 2 ? -L : L }, { strokeDashoffset: 0, duration: 1.15, ease: 'power2.inOut', clearProps: 'strokeDasharray,strokeDashoffset' }, i * .05); });
       tl.to(o, { r: R, duration: 1.45, ease: 'power3.inOut', onUpdate: () => { sc.style.clipPath = diamond(x, y, o.r); }, onComplete: () => gsap.set(sc, { clearProps: 'clipPath' }) }, .05);
-      tl.fromTo(S.zoom, { scale: 1.07, transformOrigin: '30% 60%' }, { scale: 1, duration: 1.9, ease: 'power3.out', clearProps: 'all' }, .05);
+      tl.fromTo(S.zoom, { scale: 1.07, transformOrigin: flip ? '70% 60%' : '30% 60%' }, { scale: 1, duration: 1.9, ease: 'power3.out', clearProps: 'all' }, .05);
       /* 2. logo is unveiled from its base, light crosses the gold once */
       tl.fromTo(logo, { clipPath: 'inset(100% 0% 0% 0%)', y: 14 }, { clipPath: 'inset(0% 0% 0% 0%)', y: 0, duration: 1.1, clearProps: 'clipPath,transform' }, .2);
       tl.fromTo(S.shine, { '--shine': '-80%' }, { '--shine': '80%', duration: 1.3, ease: 'power2.inOut' }, 1.05);
@@ -133,9 +133,9 @@
       const r = heroEl.getBoundingClientRect(), nx = (e.clientX - r.left) / r.width - .5, ny = (e.clientY - r.top) / r.height - .5;
       ry(nx * 16); rx(-ny * 12); px(nx * 8); py(ny * 6);
       if (!box) measure();
-      const x = e.clientX - r.left - box.x - 230, y = e.clientY - r.top - box.y - 230;
+      const lx = e.clientX - r.left - box.x, gx = flip ? box.w - lx : lx, x = gx - 230, y = e.clientY - r.top - box.y - 230;
       sx(x); sy(y); ix(-x); iy(-y);
-      const on = e.clientX - r.left > box.x + box.w * .27 && e.clientX - r.left < box.x + box.w * .56;
+      const on = gx > box.w * .27 && gx < box.w * .56;
       gsap.to(spot, { opacity: on ? 1 : 0, duration: .5, overwrite: 'auto' });
     };
     const leave = () => { rx(0); ry(0); px(0); py(0); gsap.to(spot, { opacity: 0, duration: .6, overwrite: 'auto' }); };
