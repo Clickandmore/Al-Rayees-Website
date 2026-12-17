@@ -1,133 +1,66 @@
-# Al Rayees Group — موقع الشركة | Corporate Website
+<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
 
-موقع تعريفي من صفحة واحدة لمجموعة الريس، ثنائي اللغة (عربي/إنجليزي)، مبني على **Laravel 10** + **Vite**.
-الموقع **واجهة أمامية فقط** — لا قاعدة بيانات ولا API.
+<p align="center">
+<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
+<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
+<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
+<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
+</p>
 
-A bilingual single-page corporate site for Al Rayees Group, built on **Laravel 10** + **Vite**.
-Front-end only — no database, no API.
+## About Laravel
 
----
+Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
 
-## التشغيل | Getting started
+- [Simple, fast routing engine](https://laravel.com/docs/routing).
+- [Powerful dependency injection container](https://laravel.com/docs/container).
+- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
+- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
+- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
+- [Robust background job processing](https://laravel.com/docs/queues).
+- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
 
-```bash
-composer install
-npm install
+Laravel is accessible, powerful, and provides tools required for large, robust applications.
 
-cp .env.example .env      # إن لم يكن موجوداً
-php artisan key:generate
+## Learning Laravel
 
-npm run dev               # وضع التطوير (HMR)
-php artisan serve
-```
+Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
 
-للإنتاج | For production:
+You may also try the [Laravel Bootcamp](https://bootcamp.laravel.com), where you will be guided through building a modern Laravel application from scratch.
 
-```bash
-npm run build
-php artisan config:cache && php artisan route:cache && php artisan view:cache
-```
+If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains over 2000 video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
 
-> لا حاجة لأي إعداد قاعدة بيانات — الموقع لا يتصل بأي backend.
+## Laravel Sponsors
 
----
+We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the Laravel [Patreon page](https://patreon.com/taylorotwell).
 
-## المسارات | Routes
+### Premium Partners
 
-| URL   | اللغة     | الاتجاه | Route name |
-| ----- | --------- | ------- | ---------- |
-| `/`   | العربية   | RTL     | `home.ar`  |
-| `/en` | English   | LTR     | `home.en`  |
+- **[Vehikl](https://vehikl.com/)**
+- **[Tighten Co.](https://tighten.co)**
+- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
+- **[64 Robots](https://64robots.com)**
+- **[Cubet Techno Labs](https://cubettech.com)**
+- **[Cyber-Duck](https://cyber-duck.co.uk)**
+- **[Many](https://www.many.co.uk)**
+- **[Webdock, Fast VPS Hosting](https://www.webdock.io/en)**
+- **[DevSquad](https://devsquad.com)**
+- **[Curotec](https://www.curotec.com/services/technologies/laravel/)**
+- **[OP.GG](https://op.gg)**
+- **[WebReinvent](https://webreinvent.com/?utm_source=laravel&utm_medium=github&utm_campaign=patreon-sponsors)**
+- **[Lendio](https://lendio.com)**
 
-اللغة تُحدَّد عبر `->defaults('locale', …)` في [routes/web.php](routes/web.php)، ويلتقطها
-[SetLocale](app/Http/Middleware/SetLocale.php) الذي يشارك `$locale` و`$dir` و`$isRtl` مع كل الواجهات.
+## Contributing
 
----
+Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
 
-## أين أعدّل المحتوى؟ | Where to edit content
+## Code of Conduct
 
-**كل النصوص** في ملفي الترجمة — ملفات Blade خالية تماماً من أي نص مكتوب:
+In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
 
-- [lang/ar/site.php](lang/ar/site.php) — النصوص العربية
-- [lang/en/site.php](lang/en/site.php) — النصوص الإنجليزية
+## Security Vulnerabilities
 
-الملفان يستخدمان **نفس المفاتيح حرفياً**؛ أي مفتاح تضيفه لأحدهما أضفه للآخر.
+If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
 
-هيكل الصفحة (الأقسام، ترتيب القائمة، لون كل نشاط) في [config/site.php](config/site.php).
+## License
 
----
-
-## بنية المشروع | Structure
-
-```
-app/Http/
-  Controllers/HomeController.php      عرض الصفحة الوحيدة
-  Middleware/SetLocale.php            ضبط اللغة والاتجاه ومشاركتهما مع الواجهات
-
-config/site.php                       اللغات + خريطة الأقسام + لون كل نشاط
-lang/{ar,en}/site.php                 كل نصوص الموقع
-
-resources/views/
-  layouts/app.blade.php               القالب الأساسي (<head>، الأصول، الوسوم)
-  pages/home.blade.php                الصفحة: تجمع الأقسام بالترتيب
-  partials/                           الهيدر، الفوتر، الخلفية، شاشة التحميل
-  sections/                           hero · about · overview · contact
-  sections/divisions/                 charcoal · danaroz · amtech · leadwell
-  components/                         مكوّنات Blade مجهولة قابلة لإعادة الاستخدام
-
-resources/css/
-  app.css                             نقطة الدخول (تستورد الطبقات بالترتيب)
-  base/                               tokens · reset · typography · utilities
-  layout/                             layout · header · footer
-  components/                         buttons · cards · stats · marquee · tabs · lists · contact
-  sections/                           hero · divisions
-  effects/                            ambient (الخلفية) · motion (الحركات)
-
-resources/js/
-  app.js                              نقطة الدخول
-  modules/                            preloader · header · reveal · accent · counters
-                                      pointer · tabs · embers · to-top
-```
-
----
-
-## نظام التصميم | Design system
-
-- **الرموز (Tokens)** في [resources/css/base/\_tokens.css](resources/css/base/_tokens.css) — الألوان
-  والمسافات والخطوط والحركة. لا قيمة لونية مكتوبة مباشرة خارج هذا الملف.
-- **اللون المتغيّر:** المتغيّر `--accent` يُعاد رسمه أثناء التمرير — كل نشاط له لونه
-  (الفحم برتقالي، دانا روز وردي، أمتك سماوي، ليدويل أزرق)، وباقي الصفحة ذهب المجموعة.
-  المنطق في [modules/accent.js](resources/js/modules/accent.js) والنطاقات في `_tokens.css`.
-- **دعم RTL:** الأنماط تستخدم الخصائص المنطقية (`inset-inline`, `margin-inline`, `padding-block`)،
-  ولا تُستخدم الخصائص الفيزيائية إلا حيث تكون العملية متماثلة فعلاً (توسيط، وشريط التقدّم)
-  — وهي مُعلَّمة بتعليق في مكانها.
-- **الخطوط:** Sora للاتينية، IBM Plex Sans Arabic للعربية (من Google Fonts).
-- **الأرقام:** لاتينية في اللغتين — الخط العربي المعتمد لا يحمل الأرقام الهندية،
-  وتركها للنظام يبدّل الخط في منتصف الرقم.
-
-## الحركة | Motion
-
-كل الحركات تحسينات تدريجية فوق HTML مُولَّد من الخادم — الصفحة تُقرأ كاملة بدون JavaScript.
-وكلها تتوقف عند تفعيل `prefers-reduced-motion`.
-
-| الوحدة        | الوظيفة                                                    |
-| ------------- | ---------------------------------------------------------- |
-| `preloader`   | شاشة بداية قصيرة (بحدّ أقصى 2.4 ثانية لا تحجب الصفحة أبداً) |
-| `header`      | حالة الهيدر عند التمرير + شريط التقدّم + تتبّع القسم النشط + قائمة الجوال |
-| `reveal`      | ظهور العناصر عند التمرير مع تدرّج زمني                      |
-| `accent`      | تبديل لون الصفحة حسب النشاط المعروض                         |
-| `counters`    | عدّ الأرقام تصاعدياً عند ظهورها                              |
-| `pointer`     | إضاءة تتبع المؤشر + ميلان ثلاثي الأبعاد + أزرار مغناطيسية    |
-| `tabs`        | تبويبات أسواق الفحم (بدعم لوحة المفاتيح)                     |
-| `embers`      | جمرات متحركة على canvas في الواجهة (تتوقف خارج الشاشة)       |
-| `to-top`      | زر العودة للأعلى بحلقة تقدّم                                 |
-
----
-
-## ملاحظات | Notes
-
-- الصور: لم يزوّدنا العميل بصور، فالتصميم يعتمد على التدرّجات والأيقونات المتجهة (SVG مضمّنة
-  في [components/icon.blade.php](resources/views/components/icon.blade.php)) — يمكن استبدال أي بطاقة
-  بصورة لاحقاً دون تغيير البنية.
-- كل بيانات التواصل مأخوذة حرفياً من مستند العميل، وروابط الهاتف/البريد/واتساب فعّالة.
-"# Al-Rayees-Website" 
+The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).

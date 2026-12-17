@@ -1,29 +1,26 @@
 <?php
 
-use App\Http\Controllers\PageController;
+use App\Http\Controllers\site\CompanyController;
+use App\Http\Controllers\site\HomeController;
 use Illuminate\Support\Facades\Route;
 
 /*
 |--------------------------------------------------------------------------
 | Web Routes
 |--------------------------------------------------------------------------
-| Every page in config('site.pages') is registered once per locale:
 |
-|   /about      → Arabic  (RTL, default)
-|   /en/about   → English (LTR)
+| المسارات مكتوبة بلا سابقة لغة: العربية على الرابط المجرّد والإنجليزية تحت
+| /en، و LocalePathPrefix ينزع السابقة قبل الوصول إلى هنا.
 |
-| Routes are named "{locale}.{page}" (e.g. "en.charcoal"). The locale and
-| page key are attached as route defaults and picked up by the SetLocale
-| middleware, which shares them with every view.
 */
 
-foreach (config('site.locales') as $locale => $config) {
-    foreach (config('site.pages') as $page => $meta) {
-        $uri = trim($config['prefix'] . '/' . $meta['slug'], '/');
+Route::get('/', [HomeController::class, 'index'])->name('home');
 
-        Route::get($uri === '' ? '/' : $uri, PageController::class)
-            ->defaults('locale', $locale)
-            ->defaults('page', $page)
-            ->name("{$locale}.{$page}");
-    }
-}
+Route::get('/companies/{slug}', [CompanyController::class, 'show'])
+    ->whereIn('slug', array_keys(config('companies', [])))
+    ->name('company');
+
+// عناوين النموذج الأولي القديمة (index.html، charcoal.html، ...) تُحوَّل إلى الجديدة.
+Route::get('/index.html', fn () => redirect()->route('home', [], 301));
+Route::get('/{slug}.html', fn (string $slug) => redirect()->route('company', $slug, 301))
+    ->whereIn('slug', array_keys(config('companies', [])));
