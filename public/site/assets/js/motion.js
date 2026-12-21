@@ -208,7 +208,7 @@
         let active = 0;
         slots.forEach((s, i) => {
           if (nat(i) - y <= tops[i] + H * .45) active = i;
-          let d = 0; for (let j = i + 1; j < 6; j++) d += p[j];
+          let d = 0; for (let j = i + 1; j < slots.length; j++) d += p[j];
           gsap.set(s, { scale: 1 - .034 * Math.min(d, 4) }); dims[i].style.opacity = Math.min(.62, .46 * d).toFixed(3);
           if (nat(i) - y < innerHeight * .72) play(i);
         });

@@ -12,5 +12,5 @@ return [
     'amtech' => ['style' => '--base:#0A2827;--accent:#5FD3C3;--accent-ink:#14786C'],
     'leadwell' => ['style' => '--base:#0C1D3D;--accent:#7FB2FF;--accent-ink:#2F64B8'],
     'mazhar' => ['style' => '--base:#0F271E;--accent:#8FD3A8;--accent-ink:#2E7A4E'],
-    'rays' => ['style' => '--base:#2A190D;--accent:#E3B77A;--accent-ink:#9A6420'],
+    'rays' => ['style' => '--base:#3D2416;--accent:#E9C580;--accent-ink:#8A6516'],
 ];

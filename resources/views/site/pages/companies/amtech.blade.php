@@ -14,13 +14,13 @@
   <div class="wrap cp-hero-wrap">
     <div class="cp-hero-content">
       <nav class="crumbs" aria-label="{!! __('site.amtech.crumbs.aria') !!}"><a href="{{ route('home') }}">{!! __('site.amtech.crumbs.a') !!}</a><span aria-hidden="true">/</span><a href="{{ route('home') }}#companies">{!! __('site.amtech.crumbs.a_2') !!}</a><span aria-hidden="true">/</span><span aria-current="page">{!! __('site.amtech.crumbs.span') !!}</span></nav>
-      <div class="cp-meta"><span class="cp-pill">{!! __('site.amtech.crumbs.pill') !!}</span><span class="cp-count" dir="ltr">03 / 06</span></div>
+      <div class="cp-meta"><span class="cp-pill">{!! __('site.amtech.crumbs.pill') !!}</span><span class="cp-count" dir="ltr">03 / 07</span></div>
       <h1>{!! __('site.amtech.crumbs.span') !!}</h1>
       <span class="cp-en" dir="ltr">AMTECH DENTAL LAB</span>
       <p class="cp-sub">{!! __('site.amtech.crumbs.sub') !!}</p>
       <p class="cp-lead">{!! __('site.amtech.crumbs.lead') !!}</p>
       <ul class="cp-checks">
-        <li><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>{!! __('site.amtech.crumbs.text') !!} <span dir="ltr">15</span> {!! __('site.amtech.crumbs.text_2') !!}</li>
+        <li><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>{!! __('site.amtech.crumbs.text') !!} <span dir="ltr">14</span> {!! __('site.amtech.crumbs.text_2') !!}</li>
         <li><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>{!! __('site.amtech.crumbs.text_3') !!} <span dir="ltr">2019</span></li>
         <li><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>{!! __('site.amtech.crumbs.text_4') !!}</li>
         <li><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>{!! __('site.amtech.crumbs.text_5') !!}</li>
@@ -38,7 +38,7 @@
 <section class="cp-facts" aria-label="{!! __('site.amtech.facts.aria') !!}">
   <div class="wrap">
     <div class="cp-fact"><b dir="ltr">2019</b><span>{!! __('site.amtech.facts.span') !!}</span></div>
-    <div class="cp-fact"><b data-count="15" data-prefix="+" dir="ltr">+15</b><span>{!! __('site.amtech.facts.span_2') !!}</span></div>
+    <div class="cp-fact"><b data-count="14" data-prefix="+" dir="ltr">+14</b><span>{!! __('site.amtech.facts.span_2') !!}</span></div>
     <div class="cp-fact"><b data-count="3">3</b><span>{!! __('site.amtech.facts.span_3') !!}</span></div>
     <div class="cp-fact"><b data-count="2">2</b><span>{!! __('site.amtech.facts.span_4') !!}</span></div>
     <div class="cp-fact"><b>{!! __('site.amtech.facts.b') !!}</b><span>{!! __('site.amtech.facts.span_5') !!}</span></div>
@@ -269,7 +269,7 @@
       <a class="cp-oth" href="{{ route('company', 'dana') }}" style="--c:#E7A9B0"><span class="cp-oth-img"><img src="{{ asset('site/assets/img/co-dana-bedding.jpg') }}" alt="" loading="lazy" width="400" height="300"></span><span class="cp-oth-body"><i></i><b>{!! __('site.amtech.others.b_2') !!}</b><small>{!! __('site.amtech.others.small_2') !!}</small></span></a>
       <a class="cp-oth" href="{{ route('company', 'leadwell') }}" style="--c:#7FB2FF"><span class="cp-oth-img"><img src="{{ asset('site/assets/img/co-leadwell.jpg') }}" alt="" loading="lazy" width="400" height="300"></span><span class="cp-oth-body"><i></i><b>{!! __('site.amtech.others.b_3') !!}</b><small>{!! __('site.amtech.others.small_3') !!}</small></span></a>
       <a class="cp-oth" href="{{ route('company', 'mazhar') }}" style="--c:#8FD3A8"><span class="cp-oth-img"><img src="{{ asset('site/assets/img/co-mazhar.jpg') }}" alt="" loading="lazy" width="400" height="300"></span><span class="cp-oth-body"><i></i><b>{!! __('site.amtech.others.b_4') !!}</b><small>{!! __('site.amtech.others.small_4') !!}</small></span></a>
-      <a class="cp-oth" href="{{ route('company', 'rays') }}" style="--c:#E3B77A"><span class="cp-oth-img"><img src="{{ asset('site/assets/img/co-rays.jpg') }}" alt="" loading="lazy" width="400" height="300"></span><span class="cp-oth-body"><i></i><b>{!! __('site.amtech.others.b_5') !!}</b><small>{!! __('site.amtech.others.small_5') !!}</small></span></a>
+      <a class="cp-oth" href="{{ route('company', 'rays') }}" style="--c:#E9C580"><span class="cp-oth-img"><img src="{{ asset('site/assets/img/co-rays.jpg') }}" alt="" loading="lazy" width="400" height="300"></span><span class="cp-oth-body"><i></i><b>{!! __('site.amtech.others.b_5') !!}</b><small>{!! __('site.amtech.others.small_5') !!}</small></span></a>
     </div>
   </div>
 </section>

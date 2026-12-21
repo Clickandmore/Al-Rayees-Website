@@ -15,7 +15,7 @@
   <div class="wrap cp-hero-wrap">
     <div class="cp-hero-content">
       <nav class="crumbs" aria-label="{!! __('site.rays.crumbs.aria') !!}"><a href="{{ route('home') }}">{!! __('site.rays.crumbs.a') !!}</a><span aria-hidden="true">/</span><a href="{{ route('home') }}#companies">{!! __('site.rays.crumbs.a_2') !!}</a><span aria-hidden="true">/</span><span aria-current="page">{!! __('site.rays.crumbs.span') !!}</span></nav>
-      <div class="cp-meta"><span class="cp-pill">{!! __('site.rays.crumbs.pill') !!}</span><span class="cp-count" dir="ltr">06 / 06</span></div>
+      <div class="cp-meta"><span class="cp-pill">{!! __('site.rays.crumbs.pill') !!}</span><span class="cp-count" dir="ltr">06 / 07</span></div>
       <h1>{!! __('site.rays.crumbs.span') !!}</h1>
       <span class="cp-en" dir="ltr">AL RAYEES CARPET</span>
       <p class="cp-sub">{!! __('site.rays.crumbs.sub') !!}</p>
@@ -160,8 +160,9 @@
         <h3>{!! __('site.rays.quality.h3_4') !!}</h3>
         <dl>
           <div><dt>{!! __('site.rays.quality.dt') !!}</dt><dd><a href="tel:+201100154889" dir="ltr">+20 110 015 4889</a></dd></div>
-          <div><dt>{!! __('site.rays.quality.dt_2') !!}</dt><dd><a href="mailto:rayescarpet@gmail.com" dir="ltr">rayescarpet@gmail.com</a></dd></div>
-          <div><dt>{!! __('site.rays.quality.dt_3') !!}</dt><dd dir="ltr">Al Rayees Carpet</dd></div>
+          <div><dt>{!! __('site.rays.quality.dt_2') !!}</dt><dd><a href="https://wa.me/201555663276" target="_blank" rel="noopener" dir="ltr">+20 155 566 3276</a></dd></div>
+          <div><dt>{!! __('site.rays.quality.dt_3') !!}</dt><dd><a href="mailto:rayescarpet@gmail.com" dir="ltr">rayescarpet@gmail.com</a></dd></div>
+          <div><dt>{!! __('site.rays.quality.dt_4') !!}</dt><dd dir="ltr">Al Rayees Carpet</dd></div>
         </dl>
       </div>
       <div class="cp-ship-markets">
@@ -183,9 +184,10 @@
       <ul class="cp-direct">
         <li><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg><a href="mailto:rayescarpet@gmail.com" dir="ltr">rayescarpet@gmail.com</a></li>
         <li><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg><a href="tel:+201100154889" dir="ltr">+20 110 015 4889</a></li>
+        <li><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg><a href="https://wa.me/201555663276" target="_blank" rel="noopener" dir="ltr">+20 155 566 3276</a></li>
       </ul>
     </div>
-    <form class="cp-form" data-inquiry data-email="rayescarpet@gmail.com" data-subject="{!! __('site.rays.inquiry.data_subject') !!}" novalidate>
+    <form class="cp-form" data-inquiry data-email="rayescarpet@gmail.com" data-whatsapp="201555663276" data-subject="{!! __('site.rays.inquiry.data_subject') !!}" novalidate>
       <div class="f2">
         <div class="fld"><label for="q-name">{!! __('site.rays.inquiry.label') !!}</label><input id="q-name" name="name" autocomplete="name" required></div>
         <div class="fld"><label for="q-co">{!! __('site.rays.inquiry.label_2') !!}</label><input id="q-co" name="company" autocomplete="organization" required></div>
@@ -202,7 +204,8 @@
       <p class="form-error" role="alert" hidden></p>
       <div class="cp-form-actions">
         <button class="btn-acc" type="submit" value="mail"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>{!! __('site.rays.inquiry.text') !!}</button>
-        <a class="btn-line" href="tel:+201100154889"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>{!! __('site.rays.inquiry.text_2') !!}</a>
+        <button class="btn-line" type="submit" value="whatsapp"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>{!! __('site.rays.inquiry.text_2') !!}</button>
+        <a class="btn-line" href="tel:+201100154889"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>{!! __('site.rays.inquiry.text_3') !!}</a>
       </div>
     </form>
   </div>

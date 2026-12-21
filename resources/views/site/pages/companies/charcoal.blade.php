@@ -11,7 +11,7 @@
   <div class="wrap cp-hero-wrap">
     <div class="cp-hero-content">
       <nav class="crumbs" aria-label="{!! __('site.charcoal.crumbs.aria') !!}"><a href="{{ route('home') }}">{!! __('site.charcoal.crumbs.a') !!}</a><span aria-hidden="true">/</span><a href="{{ route('home') }}#companies">{!! __('site.charcoal.crumbs.a_2') !!}</a><span aria-hidden="true">/</span><span aria-current="page">{!! __('site.charcoal.crumbs.span') !!}</span></nav>
-      <div class="cp-meta"><span class="cp-pill">{!! __('site.charcoal.crumbs.pill') !!}</span><span class="cp-count" dir="ltr">01 / 06</span></div>
+      <div class="cp-meta"><span class="cp-pill">{!! __('site.charcoal.crumbs.pill') !!}</span><span class="cp-count" dir="ltr">01 / 07</span></div>
       <h1>{!! __('site.charcoal.crumbs.span') !!}</h1>
       <span class="cp-en" dir="ltr">AL RAYEES CHARCOAL</span>
       <p class="cp-sub">{!! __('site.charcoal.crumbs.sub') !!}</p>
@@ -279,7 +279,7 @@
       <a class="cp-oth" href="{{ route('company', 'amtech') }}" style="--c:#5FD3C3"><span class="cp-oth-img"><img src="{{ asset('site/assets/img/co-amtech.jpg') }}" alt="" loading="lazy" width="400" height="300"></span><span class="cp-oth-body"><i></i><b>{!! __('site.charcoal.others.b_2') !!}</b><small>{!! __('site.charcoal.others.small_2') !!}</small></span></a>
       <a class="cp-oth" href="{{ route('company', 'leadwell') }}" style="--c:#7FB2FF"><span class="cp-oth-img"><img src="{{ asset('site/assets/img/co-leadwell.jpg') }}" alt="" loading="lazy" width="400" height="300"></span><span class="cp-oth-body"><i></i><b>{!! __('site.charcoal.others.b_3') !!}</b><small>{!! __('site.charcoal.others.small_3') !!}</small></span></a>
       <a class="cp-oth" href="{{ route('company', 'mazhar') }}" style="--c:#8FD3A8"><span class="cp-oth-img"><img src="{{ asset('site/assets/img/co-mazhar.jpg') }}" alt="" loading="lazy" width="400" height="300"></span><span class="cp-oth-body"><i></i><b>{!! __('site.charcoal.others.b_4') !!}</b><small>{!! __('site.charcoal.others.small_4') !!}</small></span></a>
-      <a class="cp-oth" href="{{ route('company', 'rays') }}" style="--c:#E3B77A"><span class="cp-oth-img"><img src="{{ asset('site/assets/img/co-rays.jpg') }}" alt="" loading="lazy" width="400" height="300"></span><span class="cp-oth-body"><i></i><b>{!! __('site.charcoal.others.b_5') !!}</b><small>{!! __('site.charcoal.others.small_5') !!}</small></span></a>
+      <a class="cp-oth" href="{{ route('company', 'rays') }}" style="--c:#E9C580"><span class="cp-oth-img"><img src="{{ asset('site/assets/img/co-rays.jpg') }}" alt="" loading="lazy" width="400" height="300"></span><span class="cp-oth-body"><i></i><b>{!! __('site.charcoal.others.b_5') !!}</b><small>{!! __('site.charcoal.others.small_5') !!}</small></span></a>
     </div>
   </div>
 </section>

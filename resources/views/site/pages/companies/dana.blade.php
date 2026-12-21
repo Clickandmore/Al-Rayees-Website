@@ -14,7 +14,7 @@
   <div class="wrap cp-hero-wrap">
     <div class="cp-hero-content">
       <nav class="crumbs" aria-label="{!! __('site.dana.crumbs.aria') !!}"><a href="{{ route('home') }}">{!! __('site.dana.crumbs.a') !!}</a><span aria-hidden="true">/</span><a href="{{ route('home') }}#companies">{!! __('site.dana.crumbs.a_2') !!}</a><span aria-hidden="true">/</span><span aria-current="page">{!! __('site.dana.crumbs.span') !!}</span></nav>
-      <div class="cp-meta"><span class="cp-pill">{!! __('site.dana.crumbs.pill') !!}</span><span class="cp-count" dir="ltr">02 / 06</span></div>
+      <div class="cp-meta"><span class="cp-pill">{!! __('site.dana.crumbs.pill') !!}</span><span class="cp-count" dir="ltr">02 / 07</span></div>
       <h1>{!! __('site.dana.crumbs.span') !!}</h1>
       <span class="cp-en" dir="ltr">DANA ROZ</span>
       <p class="cp-sub">{!! __('site.dana.crumbs.sub') !!}</p>
@@ -27,7 +27,7 @@
       </ul>
       <div class="cp-actions">
         <a class="btn-acc" href="#inquiry">{!! __('site.dana.crumbs.btn_acc') !!}<svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{!! arrowPath() !!}</svg></a>
-        <a class="btn-line" href="https://wa.me/201094997916" target="_blank" rel="noopener"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>{!! __('site.dana.crumbs.text_5') !!}</a>
+        <a class="btn-line" href="https://wa.me/201555663276" target="_blank" rel="noopener"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>{!! __('site.dana.crumbs.text_5') !!}</a>
       </div>
       <div class="cp-endorse"><img src="{{ asset('site/assets/svg/logo-mark-nav.svg') }}" alt="" width="14" height="25"><span>{!! __('site.dana.crumbs.span_2') !!}</span></div>
     </div>
@@ -40,7 +40,7 @@
     <div class="cp-fact"><b>{!! __('site.dana.facts.b') !!}</b><span>{!! __('site.dana.facts.span') !!}</span></div>
     <div class="cp-fact"><b>{!! __('site.dana.facts.b_2') !!}</b><span>{!! __('site.dana.facts.span_2') !!}</span></div>
     <div class="cp-fact"><b data-count="2">2</b><span>{!! __('site.dana.facts.span_3') !!}</span></div>
-    <div class="cp-fact"><b data-count="4">4</b><span>{!! __('site.dana.facts.span_4') !!}</span></div>
+    <div class="cp-fact"><b data-count="5">5</b><span>{!! __('site.dana.facts.span_4') !!}</span></div>
   </div>
 </section>
 
@@ -122,7 +122,7 @@
         <span class="eyebrow">{!! __('site.dana.quality.eyebrow_2') !!}</span>
         <h3>{!! __('site.dana.quality.h3_4') !!}</h3>
         <dl>
-          <div><dt>{!! __('site.dana.quality.dt') !!}</dt><dd><a href="https://wa.me/201094997916" target="_blank" rel="noopener" dir="ltr">+20 109 499 7916</a></dd></div>
+          <div><dt>{!! __('site.dana.quality.dt') !!}</dt><dd><a href="https://wa.me/201555663276" target="_blank" rel="noopener" dir="ltr">+20 155 566 3276</a></dd></div>
           <div><dt>{!! __('site.dana.quality.dt_2') !!}</dt><dd><a href="mailto:AlraiyesCorporation@alrayees.com" dir="ltr">AlraiyesCorporation@alrayees.com</a></dd></div>
           <div><dt>{!! __('site.dana.quality.dt_3') !!}</dt><dd>{!! __('site.dana.quality.dd') !!}</dd></div>
         </dl>
@@ -130,7 +130,7 @@
       <div class="cp-ship-markets">
         <span class="eyebrow">{!! __('site.dana.quality.eyebrow_3') !!}</span>
         <h3>{!! __('site.dana.quality.h3_5') !!}</h3>
-        <div class="cp-mk"><span>{!! __('site.dana.quality.span') !!}</span><span>{!! __('site.dana.quality.span_2') !!}</span><span>{!! __('site.dana.quality.span_3') !!}</span><span>{!! __('site.dana.quality.span_4') !!}</span></div>
+        <div class="cp-mk"><span>{!! __('site.dana.quality.span') !!}</span><span>{!! __('site.dana.quality.span_2') !!}</span><span>{!! __('site.dana.quality.span_3') !!}</span><span>{!! __('site.dana.quality.span_4') !!}</span><span>{!! __('site.dana.quality.span_5') !!}</span></div>
       </div>
     </div>
   </div>
@@ -144,11 +144,11 @@
       <h2 id="inq-h">{!! __('site.dana.inquiry.h2') !!}</h2>
       <p>{!! __('site.dana.inquiry.p') !!}</p>
       <ul class="cp-direct">
-        <li><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg><a href="https://wa.me/201094997916" target="_blank" rel="noopener" dir="ltr">+20 109 499 7916</a></li>
+        <li><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg><a href="https://wa.me/201555663276" target="_blank" rel="noopener" dir="ltr">+20 155 566 3276</a></li>
         <li><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg><a href="mailto:AlraiyesCorporation@alrayees.com" dir="ltr">AlraiyesCorporation@alrayees.com</a></li>
       </ul>
     </div>
-    <form class="cp-form" data-inquiry data-email="AlraiyesCorporation@alrayees.com" data-whatsapp="201094997916" data-subject="{!! __('site.dana.inquiry.data_subject') !!}" novalidate>
+    <form class="cp-form" data-inquiry data-email="AlraiyesCorporation@alrayees.com" data-whatsapp="201555663276" data-subject="{!! __('site.dana.inquiry.data_subject') !!}" novalidate>
       <div class="f2">
         <div class="fld"><label for="q-name">{!! __('site.dana.inquiry.label') !!}</label><input id="q-name" name="name" autocomplete="name" required></div>
         <div class="fld"><label for="q-phone">{!! __('site.dana.inquiry.label_2') !!}</label><input id="q-phone" name="phone" type="tel" autocomplete="tel" dir="ltr"></div>
@@ -185,7 +185,7 @@
       <a class="cp-oth" href="{{ route('company', 'amtech') }}" style="--c:#5FD3C3"><span class="cp-oth-img"><img src="{{ asset('site/assets/img/co-amtech.jpg') }}" alt="" loading="lazy" width="400" height="300"></span><span class="cp-oth-body"><i></i><b>{!! __('site.dana.others.b_2') !!}</b><small>{!! __('site.dana.others.small_2') !!}</small></span></a>
       <a class="cp-oth" href="{{ route('company', 'leadwell') }}" style="--c:#7FB2FF"><span class="cp-oth-img"><img src="{{ asset('site/assets/img/co-leadwell.jpg') }}" alt="" loading="lazy" width="400" height="300"></span><span class="cp-oth-body"><i></i><b>{!! __('site.dana.others.b_3') !!}</b><small>{!! __('site.dana.others.small_3') !!}</small></span></a>
       <a class="cp-oth" href="{{ route('company', 'mazhar') }}" style="--c:#8FD3A8"><span class="cp-oth-img"><img src="{{ asset('site/assets/img/co-mazhar.jpg') }}" alt="" loading="lazy" width="400" height="300"></span><span class="cp-oth-body"><i></i><b>{!! __('site.dana.others.b_4') !!}</b><small>{!! __('site.dana.others.small_4') !!}</small></span></a>
-      <a class="cp-oth" href="{{ route('company', 'rays') }}" style="--c:#E3B77A"><span class="cp-oth-img"><img src="{{ asset('site/assets/img/co-rays.jpg') }}" alt="" loading="lazy" width="400" height="300"></span><span class="cp-oth-body"><i></i><b>{!! __('site.dana.others.b_5') !!}</b><small>{!! __('site.dana.others.small_5') !!}</small></span></a>
+      <a class="cp-oth" href="{{ route('company', 'rays') }}" style="--c:#E9C580"><span class="cp-oth-img"><img src="{{ asset('site/assets/img/co-rays.jpg') }}" alt="" loading="lazy" width="400" height="300"></span><span class="cp-oth-body"><i></i><b>{!! __('site.dana.others.b_5') !!}</b><small>{!! __('site.dana.others.small_5') !!}</small></span></a>
     </div>
   </div>
 </section>

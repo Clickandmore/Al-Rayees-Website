@@ -8,6 +8,6 @@
 <script>
     window.AR_ROUTES = @json($arRoutes);
 </script>
-<script src="{{ asset('site/assets/js/base.js?v=1.1') }}"></script>
+<script src="{{ asset('site/assets/js/base.js?v=1.2') }}"></script>
 <script src="{{ asset('site/assets/js/vendor/gsap.min.js') }}"></script>
 <script src="{{ asset('site/assets/js/vendor/ScrollTrigger.min.js') }}"></script>

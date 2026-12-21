@@ -18,7 +18,8 @@
     { k: 'amtech', ar: t('أمتك للأسنان', 'Amtech Dental'), accent: '#5FD3C3', page: 'amtech.html' },
     { k: 'leadwell', ar: t('ليدويل', 'Leadwell'), accent: '#7FB2FF', page: 'leadwell.html' },
     { k: 'mazhar', ar: t('مؤسسة مظهر الريس', 'Mazhar Al Rayees'), accent: '#8FD3A8', page: 'mazhar.html' },
-    { k: 'rays', ar: t('الريس للسجّاد', 'Al Rayees Carpet'), accent: '#E3B77A', page: 'rays.html' },
+    { k: 'rays', ar: t('الريس للسجّاد', 'Al Rayees Carpet'), accent: '#E9C580', page: 'rays.html' },
+    { k: 'king', ar: t('الكنج', 'Al King'), accent: '#3A8EE6', page: null },
   ];
   COMPANIES.forEach(c => { c.page = (window.AR_ROUTES || {})[c.k] || c.page; });
   const AR = window.AR = { $, $$, fire, mobile, stack: null, scrollTo: scrollY_, COMPANIES, go: () => {}, mark: () => {} };
@@ -34,7 +35,7 @@
   $$('.about-actions a, .f-legal a:not(.to-top):not(.en), [data-soon]').forEach(soon);
   $$('.f-link').filter(a => /الملف التعريفي|الأخبار|Company profile|News/.test(a.textContent)).forEach(soon);
   /* company buttons and footer links open the company's page when it exists */
-  $$('.co-cta').forEach((a, i) => { const c = COMPANIES[i]; if (c && c.page) a.href = c.page; else soon(a); });
+  $$('.co-cta').forEach((a, i) => { const c = COMPANIES[i]; if (c && c.page) a.href = c.page; else if (a.getAttribute('href').startsWith('#')) soon(a); });
   $$('.f-link[href*="#co-"]').forEach(a => { const c = COMPANIES.find(x => a.getAttribute('href').endsWith('#co-' + x.k)); if (c && c.page) a.href = c.page; });
 
   /* ---------- real contact links (details already shown in the footer / used by the current site) ---------- */
@@ -74,7 +75,7 @@
       if (i === cur) return; cur = i;
       tabs.forEach((t, j) => { t.classList.toggle('is-active', i === j); t.setAttribute('aria-selected', i === j); });
       $$('button', dots).forEach((d, j) => d.classList.toggle('is-active', i === j));
-      $('#carCount').textContent = '0' + (i + 1) + ' / 06';
+      $('#carCount').textContent = String(i + 1).padStart(2, '0') + ' / ' + String(slots.length).padStart(2, '0');
       if (seen++ && tabsEl.scrollWidth > tabsEl.clientWidth + 2) {
         const a = tabs[i].getBoundingClientRect(), b = tabsEl.getBoundingClientRect();
         tabsEl.scrollTo({ left: (EN ? Math.max : Math.min)(0, tabsEl.scrollLeft + (a.left + a.right) / 2 - (b.left + b.right) / 2), behavior: reduceMQ.matches ? 'auto' : 'smooth' });
@@ -108,7 +109,7 @@
       t.addEventListener('click', () => { go(i); if (!AR.stack && !mobile.matches) mark(i); });
       t.addEventListener('keydown', e => {
         const d = { ArrowLeft: EN ? -1 : 1, ArrowRight: EN ? 1 : -1 }[e.key]; if (!d) return;
-        e.preventDefault(); const n = (i + d + 6) % 6; tabs[n].focus({ preventScroll: true }); tabs[n].click();
+        e.preventDefault(); const n = (i + d + tabs.length) % tabs.length; tabs[n].focus({ preventScroll: true }); tabs[n].click();
       });
     });
     let raf = 0;
@@ -119,7 +120,7 @@
         const c = cards.getBoundingClientRect(), pad = parseFloat(getComputedStyle(cards).paddingRight), m = EN ? c.left + pad : c.right - pad;
         const atEnd = Math.abs(cards.scrollLeft) + cards.clientWidth >= cards.scrollWidth - 4;
         const d = slots.map(s => Math.abs(s.getBoundingClientRect()[EN ? 'left' : 'right'] - m));
-        mark(atEnd ? 5 : d.indexOf(Math.min(...d)));
+        mark(atEnd ? slots.length - 1 : d.indexOf(Math.min(...d)));
         fire('swipe');
       });
     }, { passive: true });
