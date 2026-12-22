@@ -197,7 +197,7 @@ body[data-company="charcoal"] .cp-prod-img::after{content:"";position:absolute;i
 /* ================= OTHER COMPANIES ================= */
 .cp-others{background:var(--ivory)}
 .cp-others .sec-head{align-items:center}
-.cp-oth-row{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
+.cp-oth-row{display:grid;grid-template-columns:repeat(6,1fr);gap:16px}
 .cp-oth{display:flex;flex-direction:column;border-radius:16px;overflow:hidden;background:var(--sand);color:var(--navy-800)}
 .cp-oth-img{aspect-ratio:4/3;overflow:hidden;background:var(--navy-900)}
 .cp-oth-img img{width:100%;height:100%;object-fit:cover}
@@ -247,7 +247,7 @@ body[data-company="charcoal"] .cp-prod-img::after{content:"";position:absolute;i
   .cp-q-grid{grid-template-columns:repeat(2,1fr)}
   .cp-q-grid[style*="--n:3"],.cp-q-grid[style*="--n:5"]{grid-template-columns:repeat(3,1fr)}
   .cp-fact{padding:32px 18px} .cp-fact b{font-size:38px;line-height:50px}
-  .cp-oth-row{grid-template-columns:repeat(5,minmax(200px,1fr));overflow-x:auto;scrollbar-width:none;scroll-snap-type:x mandatory;margin-inline:calc(-1 * var(--gut-r)) calc(-1 * var(--gut-l));padding-inline:var(--gut-r) var(--gut-l);padding-bottom:4px}
+  .cp-oth-row{grid-template-columns:repeat(6,minmax(200px,1fr));overflow-x:auto;scrollbar-width:none;scroll-snap-type:x mandatory;margin-inline:calc(-1 * var(--gut-r)) calc(-1 * var(--gut-l));padding-inline:var(--gut-r) var(--gut-l);padding-bottom:4px}
   .cp-oth{scroll-snap-align:start}
 }
 @media (max-width:1024px){
@@ -315,3 +315,5 @@ body[data-company="charcoal"] .cp-prod-img::after{content:"";position:absolute;i
   .cp-form-actions > *{flex:1 1 100%}
   .cp-media-cap{display:none}
 }
+/* short Arabic name with a deep descender (الكنج): keep the English line clear of it */
+body[data-company="king"] .cp-en{margin-top:16px}

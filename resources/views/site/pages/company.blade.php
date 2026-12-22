@@ -7,7 +7,7 @@
 @section('body_attrs') data-company="{{ $slug }}" style="{{ $company['style'] }}" @endsection
 
 @section('css')
-    <link rel="stylesheet" href="{{ asset('site/assets/css/company.css?v=1.1') }}">
+    <link rel="stylesheet" href="{{ asset('site/assets/css/company.css?v=1.3') }}">
 @endsection
 
 @section('content')

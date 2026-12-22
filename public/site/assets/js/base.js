@@ -19,7 +19,7 @@
     { k: 'leadwell', ar: t('ليدويل', 'Leadwell'), accent: '#7FB2FF', page: 'leadwell.html' },
     { k: 'mazhar', ar: t('مؤسسة مظهر الريس', 'Mazhar Al Rayees'), accent: '#8FD3A8', page: 'mazhar.html' },
     { k: 'rays', ar: t('الريس للسجّاد', 'Al Rayees Carpet'), accent: '#E9C580', page: 'rays.html' },
-    { k: 'king', ar: t('الكنج', 'Al King'), accent: '#3A8EE6', page: null },
+    { k: 'king', ar: t('الكنج', 'Al King'), accent: '#5BAEFF', page: 'king.html' },
   ];
   COMPANIES.forEach(c => { c.page = (window.AR_ROUTES || {})[c.k] || c.page; });
   const AR = window.AR = { $, $$, fire, mobile, stack: null, scrollTo: scrollY_, COMPANIES, go: () => {}, mark: () => {} };

@@ -13,4 +13,5 @@ return [
     'leadwell' => ['style' => '--base:#0C1D3D;--accent:#7FB2FF;--accent-ink:#2F64B8'],
     'mazhar' => ['style' => '--base:#0F271E;--accent:#8FD3A8;--accent-ink:#2E7A4E'],
     'rays' => ['style' => '--base:#3D2416;--accent:#E9C580;--accent-ink:#8A6516'],
+    'king' => ['style' => '--base:#123B73;--accent:#5BAEFF;--accent-ink:#1D5FA8'],
 ];

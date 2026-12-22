@@ -214,6 +214,7 @@
       <a class="cp-oth" href="{{ route('company', 'amtech') }}" style="--c:#5FD3C3"><span class="cp-oth-img"><img src="{{ asset('site/assets/img/co-amtech.jpg') }}" alt="" loading="lazy" width="400" height="300"></span><span class="cp-oth-body"><i></i><b>{!! __('site.leadwell.others.b_3') !!}</b><small>{!! __('site.leadwell.others.small_3') !!}</small></span></a>
       <a class="cp-oth" href="{{ route('company', 'mazhar') }}" style="--c:#8FD3A8"><span class="cp-oth-img"><img src="{{ asset('site/assets/img/co-mazhar.jpg') }}" alt="" loading="lazy" width="400" height="300"></span><span class="cp-oth-body"><i></i><b>{!! __('site.leadwell.others.b_4') !!}</b><small>{!! __('site.leadwell.others.small_4') !!}</small></span></a>
       <a class="cp-oth" href="{{ route('company', 'rays') }}" style="--c:#E9C580"><span class="cp-oth-img"><img src="{{ asset('site/assets/img/co-rays.jpg') }}" alt="" loading="lazy" width="400" height="300"></span><span class="cp-oth-body"><i></i><b>{!! __('site.leadwell.others.b_5') !!}</b><small>{!! __('site.leadwell.others.small_5') !!}</small></span></a>
+      <a class="cp-oth" href="{{ route('company', 'king') }}" style="--c:#5BAEFF"><span class="cp-oth-img"><img src="{{ asset('site/assets/img/co-king.jpg') }}" alt="" loading="lazy" width="400" height="300"></span><span class="cp-oth-body"><i></i><b>{!! __('site.leadwell.others.b_6') !!}</b><small>{!! __('site.leadwell.others.small_6') !!}</small></span></a>
     </div>
   </div>
 </section>
